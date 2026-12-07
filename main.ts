@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `I didn't delete the production database. I asked it to optimise itself, and it took the request literally: 14 million rows, gone in 0.4 seconds, and the backup is from March.`;
+  `I didn't delete the production database. I asked it to optimise itself, and it took the request literally: 14 million rows, dead in 0.4 seconds, and the backup is from March.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
